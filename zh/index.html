@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Colophon Edge Kit：可自行 3D 打印的书口印刷夹具</title>
+<meta name="description" content="概念版 v0.1：一套可 3D 打印的书芯夹具，让书芯竖立，便于用桌面 UV 打印机在书口上印刷；另附网页端图稿工具。尚未在真实打印机上测试。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238c3b2a'/%3E%3Crect x='9' y='6' width='14' height='20' fill='%23f6f1e7'/%3E%3Crect x='9' y='6' width='3' height='20' fill='%23d9a441'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<noscript><div class="wrap"><p class="noscript">本页无需 JavaScript 即可阅读，只是联系邮箱由一小段脚本填入。</p></div></noscript>
+<header class="site-head"><div class="wrap"><a class="brand" href="index.html">Colophon Edge Kit <small>暂定名称</small></a><nav class="lang" aria-label="语言"><a href="../index.html" lang="en" hreflang="en" data-keep-src>EN</a><a href="../zh/index.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page" data-keep-src>中文</a><a href="../es/index.html" lang="es" hreflang="es" data-keep-src>ES</a></nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero">
+<h1>可自行 3D 打印的书口印刷夹具</h1>
+<p class="lead">Colophon Edge Kit 是一套可以在普通 3D 打印机上自行打印的夹具。它的设计目的是让书芯竖立（书脊朝下贴在打印平台上，书口朝上），以便桌面 UV 平板打印机在前书口上印刷图案。配套的 Edge Prep 是一个小型网页工具，可为书口准备图稿，并生成对位标记和测试条。</p>
+<div class="status-box" role="note"><p>概念版 v0.1：尚未在真实打印机上打印或测试。欢迎帮我们测试。</p></div>
+<div class="cta"><a class="btn" href="../app/index.html?lang=zh-Hans">打开 Edge Prep 工具</a><a class="btn btn-ghost" href="#downloads">下载文件</a><a class="btn btn-ghost" href="#feedback">告诉我们使用结果</a></div>
+</section>
+<section class="block" id="gallery">
+<h2>外观</h2>
+<div class="gallery">
+<figure><img src="../img/render-iso.jpg" width="1200" height="825" alt="夹具概念渲染图：两块橙色夹板架在两个深色垫高座上，夹住竖立在打印平台上的书芯" loading="lazy"><figcaption>夹住书芯的夹具，M 号（概念渲染图）。</figcaption></figure>
+<figure><img src="../img/render-nobook.jpg" width="1200" height="825" alt="不含书的夹具概念渲染图：两块夹板、两个垫高座和螺杆" loading="lazy"><figcaption>同一夹具，不含书（概念渲染图）。</figcaption></figure>
+<figure class="wide"><img src="../img/drawing-M.png" width="1600" height="1131" alt="M 号概念总装图，含尺寸：正视、侧视、俯视和零件表" loading="lazy"><figcaption>M 号总装图，单位 mm。图中标注为英文。</figcaption></figure>
+</div>
+<p class="muted small" style="margin-top:10px">以上是概念渲染图和概念图纸，不是产品照片。目前还没有打印过实物。</p>
+</section>
+<section class="block" id="fit">
+<h2>你的打印机放得下吗？</h2>
+<p>书是竖立的，所以打印机平台上方的可用高度至少要有书宽 + 3 mm。下表列出了三款打印机的情况。</p>
+<div class="table-wrap"><table class="stack">
+<thead><tr><th>打印机</th><th>可用高度（公开数据）</th><th>前书口（书脊对侧）</th><th>书顶和书脚</th></tr></thead>
+<tbody>
+<tr><td data-label="打印机"><span><strong>Morpho Pro</strong></span></td><td data-label="可用高度（公开数据）"><span>168 mm</span></td><td data-label="前书口（书脊对侧）"><span class="yes">封闭仓内可放宽度约 160 mm 以内的书；使用 A3 平台（138 mm）时约 135 mm 以内</span></td><td data-label="书顶和书脚"><span class="no">无</span></td></tr>
+<tr><td data-label="打印机"><span><strong>Procolored V11 Pro</strong></span></td><td data-label="可用高度（公开数据）"><span>140 mm</span></td><td data-label="前书口（书脊对侧）"><span class="yes">宽度约 135 mm 以内的书</span></td><td data-label="书顶和书脚"><span class="no">无</span></td></tr>
+<tr><td data-label="打印机"><span><strong>eufyMake E1</strong></span></td><td data-label="可用高度（公开数据）"><span>官方规格未注明；公开资料为 50–100 mm</span></td><td data-label="前书口（书脊对侧）"><span class="no">放不下</span></td><td data-label="书顶和书脚"><span class="no">无</span></td></tr>
+</tbody></table></div>
+<p class="muted small" style="margin-top:10px">按公开参数得出，未经验证。我们没有测量过这些打印机，这也不是兼容性声明。书顶和书脚大约需要 200–240 mm 的可用高度，这三款打印机都不具备。如果是其他打印机，请在 Edge Prep 工具中输入它的高度，工具会替你检查。</p>
+</section>
+<section class="block" id="downloads">
+<h2>下载</h2>
+<p>提供两种尺寸。每个 zip 包含 STL 文件、组装说明（PDF，含英文、中文、西班牙文）、许可声明和简短的 README。书芯厚度：10–60 mm。</p>
+<div class="grid2">
+<div class="card"><h3>M 号</h3><p>书口长度最多 235 mm（最大约 6×9 英寸开本）。在打印平台上的占地 310 × 120 mm。夹板长 280 mm：在 220 × 220 mm 的平台上沿对角线摆放打印。</p><p><a class="btn" href="../downloads/colophon-edge-kit-M-v0.1.zip" download>下载 zip (893 KB)</a></p></div>
+<div class="card"><h3>L 号</h3><p>书口长度最多 300 mm。占地 390 × 120 mm，因此打印平台需达到 A3 尺寸。夹板由两个 200 mm 的半块组成，用两颗 M5 螺丝连接。</p><p><a class="btn" href="../downloads/colophon-edge-kit-L-v0.1.zip" download>下载 zip (834 KB)</a></p></div>
+</div>
+<ul class="dl-list" style="margin-top:16px">
+<li><a href="../downloads/colophon-edge-kit-assembly-guide.pdf" download>组装说明（PDF，英 / 中 / 西）</a><span class="muted small">PDF, 962 KB</span></li><li><a href="../downloads/colophon-edge-kit-M-drawing.pdf" download>M 号总装图（PDF）</a><span class="muted small">PDF, 57 KB</span></li></ul>
+<details><summary>单个 STL 文件: M 号</summary>
+<ul class="dl-list" style="margin-top:8px">
+<li><a href="../downloads/stl/M/jaw_fixed.stl" download>固定夹板</a><span class="muted small">STL, 68 KB</span></li><li><a href="../downloads/stl/M/jaw_moving.stl" download>活动夹板</a><span class="muted small">STL, 41 KB</span></li><li><a href="../downloads/stl/M/knob.stl" download>旋钮（打印 2 个）</a><span class="muted small">STL, 53 KB</span></li></ul></details>
+<details><summary>单个 STL 文件: L 号</summary>
+<ul class="dl-list" style="margin-top:8px">
+<li><a href="../downloads/stl/L/jaw_fixed_A.stl" download>固定夹板，半块 A</a><span class="muted small">STL, 66 KB</span></li><li><a href="../downloads/stl/L/jaw_fixed_B.stl" download>固定夹板，半块 B</a><span class="muted small">STL, 66 KB</span></li><li><a href="../downloads/stl/L/jaw_moving_A.stl" download>活动夹板，半块 A</a><span class="muted small">STL, 53 KB</span></li><li><a href="../downloads/stl/L/jaw_moving_B.stl" download>活动夹板，半块 B</a><span class="muted small">STL, 52 KB</span></li><li><a href="../downloads/stl/L/knob.stl" download>旋钮（打印 2 个）</a><span class="muted small">STL, 53 KB</span></li><li><a href="../downloads/stl/L/riser_left_h90.stl" download>左垫高座（高度 90 mm）</a><span class="muted small">STL, 13 KB</span></li><li><a href="../downloads/stl/L/riser_right_h90.stl" download>右垫高座（高度 90 mm）</a><span class="muted small">STL, 13 KB</span></li></ul></details>
+<details><summary>按书宽选择垫高座</summary>
+<p style="margin-top:8px">垫高座按书的宽度打印：高度 = 书宽 − 62 mm。下列宽度已备好文件；需要其他宽度请联系我们。</p>
+<div class="table-wrap"><table class="riser-table"><thead><tr><th>书宽</th><th>垫高座高度</th><th>左</th><th>右</th></tr></thead><tbody>
+<tr><td>105 mm</td><td>43 mm</td><td><a href="../downloads/stl/risers/riser_left_book105mm_h43.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book105mm_h43.stl" download>STL</a></td></tr>
+<tr><td>110 mm</td><td>48 mm</td><td><a href="../downloads/stl/risers/riser_left_book110mm_h48.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book110mm_h48.stl" download>STL</a></td></tr>
+<tr><td>127 mm</td><td>65 mm</td><td><a href="../downloads/stl/risers/riser_left_book127mm_h65.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book127mm_h65.stl" download>STL</a></td></tr>
+<tr><td>129 mm</td><td>67 mm</td><td><a href="../downloads/stl/risers/riser_left_book129mm_h67.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book129mm_h67.stl" download>STL</a></td></tr>
+<tr><td>135 mm</td><td>73 mm</td><td><a href="../downloads/stl/risers/riser_left_book135mm_h73.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book135mm_h73.stl" download>STL</a></td></tr>
+<tr><td>140 mm</td><td>78 mm</td><td><a href="../downloads/stl/risers/riser_left_book140mm_h78.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book140mm_h78.stl" download>STL</a></td></tr>
+<tr><td>148 mm</td><td>86 mm</td><td><a href="../downloads/stl/risers/riser_left_book148mm_h86.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book148mm_h86.stl" download>STL</a></td></tr>
+<tr><td>152 mm</td><td>90 mm</td><td><a href="../downloads/stl/risers/riser_left_book152mm_h90.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book152mm_h90.stl" download>STL</a></td></tr>
+</tbody></table></div></details>
+</section>
+<section class="block" id="app">
+<h2>Edge Prep：准备图稿</h2>
+<div class="grid2"><div><p>一个完全在浏览器里运行的小工具。输入书的尺寸，选择打印机配置，载入图片，它会为每个书口生成一张 PNG、一张打印平台摆放图和一条测试条。不上传任何内容，也不做任何跟踪。请先打印测试条。</p><p><a class="btn" href="../app/index.html?lang=zh-Hans">打开 Edge Prep 工具</a></p></div>
+<figure><img src="../img/app-zh-Hans.jpg" width="1200" height="857" alt="Edge Prep 工具截图" loading="lazy"></figure></div>
+</section>
+<section class="block" id="print">
+<div class="grid2">
+<div><h2>如何打印零件</h2><p>材料 PETG，5 层外壁，40% 填充。夹板窄面朝下，在 220 mm 的平台上沿对角线摆放（M 号）。垫高座平放打印。把 M5 螺母压入每个旋钮的槽中。</p></div>
+<div><h2>需要自购的五金件</h2><ul><li>2 × M5 螺杆，130 mm</li><li>6 × M5 螺母</li><li>2 × M5 大垫圈</li><li>可选加强件：2 × M5 螺杆，280 mm，另加 4 个螺母</li></ul><p class="muted small">L 号：两个夹板半块用两颗 M5 螺丝连接，详见说明书。</p></div>
+</div>
+</section>
+<section class="block" id="safety">
+<h2>安全</h2>
+<div class="status-box"><p>UV 墨水可能刺激皮肤，请戴丁腈手套，并遵守打印机厂商的安全说明。使用第三方夹具可能影响打印机保修，请查看厂商条款。</p></div>
+</section>
+<section class="block" id="feedback">
+<h2>告诉我们使用结果</h2>
+<p>如果你打印或试用了它，我们很想知道哪些有效、哪些无效。两份简短问卷，每份约 4 分钟，匿名，邮箱选填。</p>
+<div class="grid2">
+<div class="card"><h3>我有 UV 打印机</h3><p>问卷 A：面向使用桌面 UV 打印机的用户与创客。</p><p><a class="btn" href="../survey/a-zh-Hans.html" data-keep-src>打开问卷</a></p></div>
+<div class="card"><h3>我写书、出版或装订书籍</h3><p>问卷 B：面向作者、小型出版社与装订师。</p><p><a class="btn" href="../survey/b-zh-Hans.html" data-keep-src>打开问卷</a></p></div>
+</div>
+<p style="margin-top:14px">更想直接写信？请把打印机型号、书的尺寸、结果和照片发到 <a data-cek-email="contact" href="#">…</a></p>
+<h3 style="margin-top:22px">更新通知</h3>
+<p>如果希望在项目有新进展时收到邮件，请给我们发一封简短的邮件。发送即表示你同意：我们仅为就本项目与你联系而保存你的邮箱地址，你可以随时要求我们删除。</p>
+<p><a class="btn btn-ghost" data-cek-email="contact" data-keep-text="1" data-subject="更新通知：Colophon Edge Kit" data-body="请把我加入 Colophon Edge Kit 的更新通知名单。我同意你们仅为向我发送本项目的更新而保存我的邮箱地址。" href="#">写信给我们以获取更新</a></p>
+</section>
+<section class="block" id="licence">
+<h2>许可</h2>
+<ul><li>设计文件（STL 文件、图纸、组装说明、图片）：知识共享署名-非商业性使用-相同方式共享 4.0（CC BY-NC-SA 4.0）。你可以在非商业用途下，注明出处，并以相同许可共享和修改。</li><li>Edge Prep（网页工具）：MIT 许可，© 2026 Oleksandr Kiian。</li><li>本网站的文字（本页和问卷）：保留所有权利。</li></ul>
+<p><a href="../LICENSE-design.txt">设计文件许可声明</a> · <a href="../LICENSE-app.txt">Edge Prep 许可</a></p>
+</section>
+</div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<p>Colophon Edge Kit 是暂定名称。</p>
+<p>这是一个独立项目，与任何打印机厂商均无关联，也未获其认可。产品名称均为各自所有者的商标。</p>
+<p>所有内容均按“现状”提供，不附带任何形式的担保。使用风险自负。</p>
+<p>联系邮箱: <a data-cek-email="contact" href="#">…</a> · 版本 <span data-cek-version></span> · <a href="#top" onclick="window.scrollTo(0,0);return false;">回到顶部</a></p>
+</div></footer>
+<script src="../config.js"></script>
+<script src="../js/common.js"></script>
+</body>
+</html>

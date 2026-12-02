@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Colophon Edge Kit: a 3D-printable clamp for printing on book edges</title>
+<meta name="description" content="Concept v0.1: a 3D-printable clamp that holds a book block upright for edge printing on a desktop UV printer, plus a free in-browser artwork tool. Not yet tested on a real printer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238c3b2a'/%3E%3Crect x='9' y='6' width='14' height='20' fill='%23f6f1e7'/%3E%3Crect x='9' y='6' width='3' height='20' fill='%23d9a441'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<noscript><div class="wrap"><p class="noscript">This page works without JavaScript, except that the contact e-mail address is filled in by a small script.</p></div></noscript>
+<header class="site-head"><div class="wrap"><a class="brand" href="index.html">Colophon Edge Kit <small>working name</small></a><nav class="lang" aria-label="Language"><a href="index.html" lang="en" hreflang="en" aria-current="page" data-keep-src>EN</a><a href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans" data-keep-src>中文</a><a href="es/index.html" lang="es" hreflang="es" data-keep-src>ES</a></nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero">
+<h1>A 3D-printable clamp for printing on the edges of books</h1>
+<p class="lead">Colophon Edge Kit is a clamp you print on an ordinary 3D printer. It is designed to hold a book block upright, spine on the bed and edge facing up, so that a desktop UV flatbed printer can print artwork on the fore edge. It comes with Edge Prep, a small web tool that prepares your artwork for the edge, with registration marks and a test strip.</p>
+<div class="status-box" role="note"><p>Concept v0.1 — not yet printed or tested on a real printer. Help us test it.</p></div>
+<div class="cta"><a class="btn" href="app/index.html?lang=en">Open the Edge Prep tool</a><a class="btn btn-ghost" href="#downloads">Download the files</a><a class="btn btn-ghost" href="#feedback">Tell us how it went</a></div>
+</section>
+<section class="block" id="gallery">
+<h2>What it looks like</h2>
+<div class="gallery">
+<figure><img src="img/render-iso.jpg" width="1200" height="825" alt="Concept render of the clamp: two orange jaws on two dark risers holding a standing book block on a printer bed" loading="lazy"><figcaption>Clamp with a book block, size M (concept render).</figcaption></figure>
+<figure><img src="img/render-nobook.jpg" width="1200" height="825" alt="Concept render of the clamp without a book: two jaws, two risers and the threaded rods" loading="lazy"><figcaption>The same clamp without the book (concept render).</figcaption></figure>
+<figure class="wide"><img src="img/drawing-M.png" width="1600" height="1131" alt="Concept general-arrangement drawing of size M with dimensions: front, side and top views and a parts table" loading="lazy"><figcaption>General-arrangement drawing, size M, dimensions in mm. Labels are in English.</figcaption></figure>
+</div>
+<p class="muted small" style="margin-top:10px">These are concept renders and a concept drawing, not photos of a product. Nothing has been printed yet.</p>
+</section>
+<section class="block" id="fit">
+<h2>Will it fit your printer?</h2>
+<p>The book stands upright, so the printer needs free height above its bed of at least the book width plus 3 mm. The table shows what that means for three printers.</p>
+<div class="table-wrap"><table class="stack">
+<thead><tr><th>Printer</th><th>Free height (published)</th><th>Fore edge (side opposite the spine)</th><th>Top and bottom edges</th></tr></thead>
+<tbody>
+<tr><td data-label="Printer"><span><strong>Morpho Pro</strong></span></td><td data-label="Free height (published)"><span>168 mm</span></td><td data-label="Fore edge (side opposite the spine)"><span class="yes">Books up to about 160 mm wide in the enclosed chamber; about 135 mm with the A3 table (138 mm)</span></td><td data-label="Top and bottom edges"><span class="no">None</span></td></tr>
+<tr><td data-label="Printer"><span><strong>Procolored V11 Pro</strong></span></td><td data-label="Free height (published)"><span>140 mm</span></td><td data-label="Fore edge (side opposite the spine)"><span class="yes">Books up to about 135 mm wide</span></td><td data-label="Top and bottom edges"><span class="no">None</span></td></tr>
+<tr><td data-label="Printer"><span><strong>eufyMake E1</strong></span></td><td data-label="Free height (published)"><span>Not stated in the official spec; 50–100 mm in public sources</span></td><td data-label="Fore edge (side opposite the spine)"><span class="no">Does not fit</span></td><td data-label="Top and bottom edges"><span class="no">None</span></td></tr>
+</tbody></table></div>
+<p class="muted small" style="margin-top:10px">By published dimensions, unverified. We have not measured these printers, and this is not a compatibility claim. Top and bottom edges would need roughly 200–240 mm of free height, which none of the three offers. For another printer, enter its height in the Edge Prep tool, which checks it for you.</p>
+</section>
+<section class="block" id="downloads">
+<h2>Downloads</h2>
+<p>Two sizes. Each zip has the STL files, the assembly guide (PDF in English, 中文 and Español), a licence notice and a short README. Block thickness: 10–60 mm.</p>
+<div class="grid2">
+<div class="card"><h3>Size M</h3><p>Edges up to 235 mm long (formats up to 6×9 in). Footprint on the printer bed 310 × 120 mm. Jaws are 280 mm: print them diagonally on a 220 × 220 mm bed.</p><p><a class="btn" href="downloads/colophon-edge-kit-M-v0.1.zip" download>Download the zip (893 KB)</a></p></div>
+<div class="card"><h3>Size L</h3><p>Edges up to 300 mm long. Footprint 390 × 120 mm, so the printer bed must be A3 size. Jaws come in two halves of 200 mm each, joined with two M5 screws.</p><p><a class="btn" href="downloads/colophon-edge-kit-L-v0.1.zip" download>Download the zip (834 KB)</a></p></div>
+</div>
+<ul class="dl-list" style="margin-top:16px">
+<li><a href="downloads/colophon-edge-kit-assembly-guide.pdf" download>Assembly guide (PDF, EN / 中文 / ES)</a><span class="muted small">PDF, 962 KB</span></li><li><a href="downloads/colophon-edge-kit-M-drawing.pdf" download>General-arrangement drawing, size M (PDF)</a><span class="muted small">PDF, 57 KB</span></li></ul>
+<details><summary>Single STL files: Size M</summary>
+<ul class="dl-list" style="margin-top:8px">
+<li><a href="downloads/stl/M/jaw_fixed.stl" download>Jaw, fixed</a><span class="muted small">STL, 68 KB</span></li><li><a href="downloads/stl/M/jaw_moving.stl" download>Jaw, moving</a><span class="muted small">STL, 41 KB</span></li><li><a href="downloads/stl/M/knob.stl" download>Knob (print 2)</a><span class="muted small">STL, 53 KB</span></li></ul></details>
+<details><summary>Single STL files: Size L</summary>
+<ul class="dl-list" style="margin-top:8px">
+<li><a href="downloads/stl/L/jaw_fixed_A.stl" download>Jaw, fixed, half A</a><span class="muted small">STL, 66 KB</span></li><li><a href="downloads/stl/L/jaw_fixed_B.stl" download>Jaw, fixed, half B</a><span class="muted small">STL, 66 KB</span></li><li><a href="downloads/stl/L/jaw_moving_A.stl" download>Jaw, moving, half A</a><span class="muted small">STL, 53 KB</span></li><li><a href="downloads/stl/L/jaw_moving_B.stl" download>Jaw, moving, half B</a><span class="muted small">STL, 52 KB</span></li><li><a href="downloads/stl/L/knob.stl" download>Knob (print 2)</a><span class="muted small">STL, 53 KB</span></li><li><a href="downloads/stl/L/riser_left_h90.stl" download>Riser, left (height 90 mm)</a><span class="muted small">STL, 13 KB</span></li><li><a href="downloads/stl/L/riser_right_h90.stl" download>Riser, right (height 90 mm)</a><span class="muted small">STL, 13 KB</span></li></ul></details>
+<details><summary>Risers by book width</summary>
+<p style="margin-top:8px">Risers are printed to the width of your book: height = book width − 62 mm. Ready-made for these widths; need another width? Write to us.</p>
+<div class="table-wrap"><table class="riser-table"><thead><tr><th>Book width</th><th>Riser height</th><th>Left</th><th>Right</th></tr></thead><tbody>
+<tr><td>105 mm</td><td>43 mm</td><td><a href="downloads/stl/risers/riser_left_book105mm_h43.stl" download>STL</a></td><td><a href="downloads/stl/risers/riser_right_book105mm_h43.stl" download>STL</a></td></tr>
+<tr><td>110 mm</td><td>48 mm</td><td><a href="downloads/stl/risers/riser_left_book110mm_h48.stl" download>STL</a></td><td><a href="downloads/stl/risers/riser_right_book110mm_h48.stl" download>STL</a></td></tr>
+<tr><td>127 mm</td><td>65 mm</td><td><a href="downloads/stl/risers/riser_left_book127mm_h65.stl" download>STL</a></td><td><a href="downloads/stl/risers/riser_right_book127mm_h65.stl" download>STL</a></td></tr>
+<tr><td>129 mm</td><td>67 mm</td><td><a href="downloads/stl/risers/riser_left_book129mm_h67.stl" download>STL</a></td><td><a href="downloads/stl/risers/riser_right_book129mm_h67.stl" download>STL</a></td></tr>
+<tr><td>135 mm</td><td>73 mm</td><td><a href="downloads/stl/risers/riser_left_book135mm_h73.stl" download>STL</a></td><td><a href="downloads/stl/risers/riser_right_book135mm_h73.stl" download>STL</a></td></tr>
+<tr><td>140 mm</td><td>78 mm</td><td><a href="downloads/stl/risers/riser_left_book140mm_h78.stl" download>STL</a></td><td><a href="downloads/stl/risers/riser_right_book140mm_h78.stl" download>STL</a></td></tr>
+<tr><td>148 mm</td><td>86 mm</td><td><a href="downloads/stl/risers/riser_left_book148mm_h86.stl" download>STL</a></td><td><a href="downloads/stl/risers/riser_right_book148mm_h86.stl" download>STL</a></td></tr>
+<tr><td>152 mm</td><td>90 mm</td><td><a href="downloads/stl/risers/riser_left_book152mm_h90.stl" download>STL</a></td><td><a href="downloads/stl/risers/riser_right_book152mm_h90.stl" download>STL</a></td></tr>
+</tbody></table></div></details>
+</section>
+<section class="block" id="app">
+<h2>Edge Prep: prepare the artwork</h2>
+<div class="grid2"><div><p>A small tool that runs entirely in your browser. Enter the book size, choose a printer profile, load your image, and it gives you one PNG per edge, a placement sheet for the printer bed and a test strip. Nothing is uploaded and nothing is tracked. Print the test strip first.</p><p><a class="btn" href="app/index.html?lang=en">Open the Edge Prep tool</a></p></div>
+<figure><img src="img/app-en.jpg" width="1200" height="857" alt="Screenshot of the Edge Prep tool" loading="lazy"></figure></div>
+</section>
+<section class="block" id="print">
+<div class="grid2">
+<div><h2>How to print the parts</h2><p>Material PETG, 5 walls, 40% infill. Print the jaws on their narrow side, laid diagonally on a 220 mm bed (size M). Print the risers flat. Press an M5 nut into the pocket of each knob.</p></div>
+<div><h2>Hardware to buy</h2><ul><li>2 × M5 threaded rod, 130 mm</li><li>6 × M5 nut</li><li>2 × M5 wide washer</li><li>Optional stiffeners: 2 × M5 threaded rod, 280 mm, plus 4 nuts</li></ul><p class="muted small">Size L: the two jaw halves are joined with two M5 screws; see the guide.</p></div>
+</div>
+</section>
+<section class="block" id="safety">
+<h2>Safety</h2>
+<div class="status-box"><p>UV ink can irritate skin. Wear nitrile gloves. Follow your printer maker&#x27;s safety guide. Using a third-party jig may affect your printer warranty; check the maker&#x27;s terms.</p></div>
+</section>
+<section class="block" id="feedback">
+<h2>Tell us how it went</h2>
+<p>If you print it or try it, we would like to hear what worked and what did not. Two short surveys, about 4 minutes each, anonymous. E-mail is optional.</p>
+<div class="grid2">
+<div class="card"><h3>I own a UV printer</h3><p>Survey A: for owners and makers who use a desktop UV printer.</p><p><a class="btn" href="survey/a-en.html" data-keep-src>Open the survey</a></p></div>
+<div class="card"><h3>I write, publish or bind books</h3><p>Survey B: for authors, small presses and bookbinders.</p><p><a class="btn" href="survey/b-en.html" data-keep-src>Open the survey</a></p></div>
+</div>
+<p style="margin-top:14px">Prefer to write? Send your printer model, book size, what happened and photos to <a data-cek-email="contact" href="#">…</a></p>
+<h3 style="margin-top:22px">Updates</h3>
+<p>If you would like an e-mail when there is news about this project, send us a short message. By sending it you agree that we keep your e-mail address only to write to you about this project, and you can ask us to delete it at any time.</p>
+<p><a class="btn btn-ghost" data-cek-email="contact" data-keep-text="1" data-subject="Updates: Colophon Edge Kit" data-body="Please add me to the update list for Colophon Edge Kit. I agree that you keep my e-mail address only to send me updates about this project." href="#">Write to us to get updates</a></p>
+</section>
+<section class="block" id="licence">
+<h2>Licence</h2>
+<ul><li>Designs (STL files, drawings, assembly guide, images): Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0). You may share and adapt them for non-commercial use, with credit, under the same licence.</li><li>Edge Prep (the web tool): MIT licence, © 2026 Oleksandr Kiian.</li><li>Texts on this site (this page and the surveys): all rights reserved.</li></ul>
+<p><a href="LICENSE-design.txt">Design licence notice</a> · <a href="LICENSE-app.txt">Edge Prep licence</a></p>
+</section>
+</div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<p>Colophon Edge Kit is a working name.</p>
+<p>This is an independent project. It is not affiliated with or endorsed by any printer maker. Product names are trademarks of their owners.</p>
+<p>Everything is provided as is, without warranty of any kind. Use at your own risk.</p>
+<p>Contact: <a data-cek-email="contact" href="#">…</a> · Version <span data-cek-version></span> · <a href="#top" onclick="window.scrollTo(0,0);return false;">Back to top</a></p>
+</div></footer>
+<script src="config.js"></script>
+<script src="js/common.js"></script>
+</body>
+</html>

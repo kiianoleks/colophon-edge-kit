@@ -1,0 +1,42 @@
+Colophon Edge Kit: design files
+Copyright (c) 2026 Oleksandr Kiian
+
+The design files of Colophon Edge Kit (STL files, technical drawings, the
+assembly guide, and the images and renders) are licensed under
+
+  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+  (CC BY-NC-SA 4.0)
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format.
+  - Adapt: remix, transform, and build upon the material.
+
+Under these terms:
+  - Attribution: give appropriate credit, provide a link to the licence, and
+    indicate if changes were made. Suggested credit:
+    "Colophon Edge Kit by Oleksandr Kiian, CC BY-NC-SA 4.0".
+  - NonCommercial: you may not use the material for commercial purposes.
+  - ShareAlike: if you remix, transform, or build upon the material, you must
+    distribute your contributions under the same licence.
+  - No additional restrictions: you may not apply legal terms or technological
+    measures that legally restrict others from doing anything the licence permits.
+
+Legal code (the binding text), as a plain address:
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Human-readable summary:
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+This notice is a short summary. It is not a licence by itself and does not
+replace the legal code above.
+
+Not covered by this notice:
+  - The Edge Prep web tool is licensed separately (MIT, see LICENSE-app.txt).
+  - The texts of the project web site (landing page and surveys): all rights reserved.
+
+"Colophon Edge Kit" is a working name. This is an independent project. It is not
+affiliated with or endorsed by any printer maker. Product names mentioned are
+trademarks of their owners.
+
+The design files are provided as is, without warranty of any kind. They are a
+concept (v0.1) that has not been printed or tested on a real printer. Use at
+your own risk.

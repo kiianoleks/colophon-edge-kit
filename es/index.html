@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Colophon Edge Kit: una prensa imprimible en 3D para imprimir en los cantos de los libros</title>
+<meta name="description" content="Concepto v0.1: una prensa imprimible en 3D que sujeta el bloque del libro en vertical para imprimir en los cantos con una impresora UV de escritorio, más una herramienta web para preparar el diseño. Aún sin probar en una impresora real.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238c3b2a'/%3E%3Crect x='9' y='6' width='14' height='20' fill='%23f6f1e7'/%3E%3Crect x='9' y='6' width='3' height='20' fill='%23d9a441'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<noscript><div class="wrap"><p class="noscript">Esta página funciona sin JavaScript, salvo que un pequeño script rellena la dirección de contacto.</p></div></noscript>
+<header class="site-head"><div class="wrap"><a class="brand" href="index.html">Colophon Edge Kit <small>nombre provisional</small></a><nav class="lang" aria-label="Idioma"><a href="../index.html" lang="en" hreflang="en" data-keep-src>EN</a><a href="../zh/index.html" lang="zh-Hans" hreflang="zh-Hans" data-keep-src>中文</a><a href="../es/index.html" lang="es" hreflang="es" aria-current="page" data-keep-src>ES</a></nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero">
+<h1>Una prensa imprimible en 3D para imprimir en los cantos de los libros</h1>
+<p class="lead">Colophon Edge Kit es una prensa que imprimes en cualquier impresora 3D normal. Está diseñada para sujetar el bloque del libro en vertical (lomo sobre la cama, canto hacia arriba) para que una impresora UV plana de escritorio pueda imprimir una imagen en el canto delantero. Incluye Edge Prep, una pequeña herramienta web que prepara tu diseño para el canto, con marcas de registro y una tira de prueba.</p>
+<div class="status-box" role="note"><p>Concepto v0.1: todavía no se ha impreso ni probado en una impresora real. Ayúdanos a probarlo.</p></div>
+<div class="cta"><a class="btn" href="../app/index.html?lang=es">Abrir la herramienta Edge Prep</a><a class="btn btn-ghost" href="#downloads">Descargar los archivos</a><a class="btn btn-ghost" href="#feedback">Cuéntanos cómo te fue</a></div>
+</section>
+<section class="block" id="gallery">
+<h2>Así se ve</h2>
+<div class="gallery">
+<figure><img src="../img/render-iso.jpg" width="1200" height="825" alt="Render conceptual de la prensa: dos mordazas naranjas sobre dos soportes oscuros sujetando un bloque de libro en vertical sobre la cama de la impresora" loading="lazy"><figcaption>La prensa con un bloque de libro, talla M (render conceptual).</figcaption></figure>
+<figure><img src="../img/render-nobook.jpg" width="1200" height="825" alt="Render conceptual de la prensa sin libro: dos mordazas, dos soportes y las varillas roscadas" loading="lazy"><figcaption>La misma prensa sin el libro (render conceptual).</figcaption></figure>
+<figure class="wide"><img src="../img/drawing-M.png" width="1600" height="1131" alt="Plano conceptual de conjunto de la talla M con cotas: vistas frontal, lateral y superior, y tabla de piezas" loading="lazy"><figcaption>Plano de conjunto, talla M, cotas en mm. Las etiquetas están en inglés.</figcaption></figure>
+</div>
+<p class="muted small" style="margin-top:10px">Son renders y un plano conceptuales, no fotos de un producto. Todavía no se ha impreso nada.</p>
+</section>
+<section class="block" id="fit">
+<h2>¿Cabe en tu impresora?</h2>
+<p>El libro queda en vertical, así que la impresora necesita una altura libre sobre su cama de al menos el ancho del libro más 3 mm. La tabla muestra qué significa eso en tres impresoras.</p>
+<div class="table-wrap"><table class="stack">
+<thead><tr><th>Impresora</th><th>Altura libre (publicada)</th><th>Canto delantero (el opuesto al lomo)</th><th>Cantos superior e inferior</th></tr></thead>
+<tbody>
+<tr><td data-label="Impresora"><span><strong>Morpho Pro</strong></span></td><td data-label="Altura libre (publicada)"><span>168 mm</span></td><td data-label="Canto delantero (el opuesto al lomo)"><span class="yes">Libros de hasta unos 160 mm de ancho en la cámara cerrada; unos 135 mm con la mesa A3 (138 mm)</span></td><td data-label="Cantos superior e inferior"><span class="no">Ninguno</span></td></tr>
+<tr><td data-label="Impresora"><span><strong>Procolored V11 Pro</strong></span></td><td data-label="Altura libre (publicada)"><span>140 mm</span></td><td data-label="Canto delantero (el opuesto al lomo)"><span class="yes">Libros de hasta unos 135 mm de ancho</span></td><td data-label="Cantos superior e inferior"><span class="no">Ninguno</span></td></tr>
+<tr><td data-label="Impresora"><span><strong>eufyMake E1</strong></span></td><td data-label="Altura libre (publicada)"><span>No figura en la ficha oficial; 50–100 mm según fuentes públicas</span></td><td data-label="Canto delantero (el opuesto al lomo)"><span class="no">No cabe</span></td><td data-label="Cantos superior e inferior"><span class="no">Ninguno</span></td></tr>
+</tbody></table></div>
+<p class="muted small" style="margin-top:10px">Según las medidas publicadas, sin verificar. No hemos medido estas impresoras y esto no es una afirmación de compatibilidad. Los cantos superior e inferior necesitarían unos 200–240 mm de altura libre, y ninguna de las tres la ofrece. Para otra impresora, introduce su altura en la herramienta Edge Prep, que lo comprueba por ti.</p>
+</section>
+<section class="block" id="downloads">
+<h2>Descargas</h2>
+<p>Dos tallas. Cada zip incluye los archivos STL, la guía de montaje (PDF en English, 中文 y Español), un aviso de licencia y un README breve. Grosor del bloque: 10–60 mm.</p>
+<div class="grid2">
+<div class="card"><h3>Talla M</h3><p>Cantos de hasta 235 mm de largo (formatos de hasta 6×9 pulgadas). Huella sobre la cama de la impresora: 310 × 120 mm. Las mordazas miden 280 mm: imprímelas en diagonal sobre una cama de 220 × 220 mm.</p><p><a class="btn" href="../downloads/colophon-edge-kit-M-v0.1.zip" download>Descargar el zip (893 KB)</a></p></div>
+<div class="card"><h3>Talla L</h3><p>Cantos de hasta 300 mm de largo. Huella de 390 × 120 mm, por lo que la cama debe ser de tamaño A3. Las mordazas vienen en dos mitades de 200 mm unidas con dos tornillos M5.</p><p><a class="btn" href="../downloads/colophon-edge-kit-L-v0.1.zip" download>Descargar el zip (834 KB)</a></p></div>
+</div>
+<ul class="dl-list" style="margin-top:16px">
+<li><a href="../downloads/colophon-edge-kit-assembly-guide.pdf" download>Guía de montaje (PDF, EN / 中文 / ES)</a><span class="muted small">PDF, 962 KB</span></li><li><a href="../downloads/colophon-edge-kit-M-drawing.pdf" download>Plano de conjunto, talla M (PDF)</a><span class="muted small">PDF, 57 KB</span></li></ul>
+<details><summary>Archivos STL sueltos: Talla M</summary>
+<ul class="dl-list" style="margin-top:8px">
+<li><a href="../downloads/stl/M/jaw_fixed.stl" download>Mordaza fija</a><span class="muted small">STL, 68 KB</span></li><li><a href="../downloads/stl/M/jaw_moving.stl" download>Mordaza móvil</a><span class="muted small">STL, 41 KB</span></li><li><a href="../downloads/stl/M/knob.stl" download>Pomo (imprime 2)</a><span class="muted small">STL, 53 KB</span></li></ul></details>
+<details><summary>Archivos STL sueltos: Talla L</summary>
+<ul class="dl-list" style="margin-top:8px">
+<li><a href="../downloads/stl/L/jaw_fixed_A.stl" download>Mordaza fija, mitad A</a><span class="muted small">STL, 66 KB</span></li><li><a href="../downloads/stl/L/jaw_fixed_B.stl" download>Mordaza fija, mitad B</a><span class="muted small">STL, 66 KB</span></li><li><a href="../downloads/stl/L/jaw_moving_A.stl" download>Mordaza móvil, mitad A</a><span class="muted small">STL, 53 KB</span></li><li><a href="../downloads/stl/L/jaw_moving_B.stl" download>Mordaza móvil, mitad B</a><span class="muted small">STL, 52 KB</span></li><li><a href="../downloads/stl/L/knob.stl" download>Pomo (imprime 2)</a><span class="muted small">STL, 53 KB</span></li><li><a href="../downloads/stl/L/riser_left_h90.stl" download>Soporte izquierdo (altura 90 mm)</a><span class="muted small">STL, 13 KB</span></li><li><a href="../downloads/stl/L/riser_right_h90.stl" download>Soporte derecho (altura 90 mm)</a><span class="muted small">STL, 13 KB</span></li></ul></details>
+<details><summary>Soportes según el ancho del libro</summary>
+<p style="margin-top:8px">Los soportes se imprimen según el ancho de tu libro: altura = ancho del libro − 62 mm. Hay archivos listos para estos anchos; si necesitas otro, escríbenos.</p>
+<div class="table-wrap"><table class="riser-table"><thead><tr><th>Ancho del libro</th><th>Altura del soporte</th><th>Izquierdo</th><th>Derecho</th></tr></thead><tbody>
+<tr><td>105 mm</td><td>43 mm</td><td><a href="../downloads/stl/risers/riser_left_book105mm_h43.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book105mm_h43.stl" download>STL</a></td></tr>
+<tr><td>110 mm</td><td>48 mm</td><td><a href="../downloads/stl/risers/riser_left_book110mm_h48.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book110mm_h48.stl" download>STL</a></td></tr>
+<tr><td>127 mm</td><td>65 mm</td><td><a href="../downloads/stl/risers/riser_left_book127mm_h65.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book127mm_h65.stl" download>STL</a></td></tr>
+<tr><td>129 mm</td><td>67 mm</td><td><a href="../downloads/stl/risers/riser_left_book129mm_h67.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book129mm_h67.stl" download>STL</a></td></tr>
+<tr><td>135 mm</td><td>73 mm</td><td><a href="../downloads/stl/risers/riser_left_book135mm_h73.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book135mm_h73.stl" download>STL</a></td></tr>
+<tr><td>140 mm</td><td>78 mm</td><td><a href="../downloads/stl/risers/riser_left_book140mm_h78.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book140mm_h78.stl" download>STL</a></td></tr>
+<tr><td>148 mm</td><td>86 mm</td><td><a href="../downloads/stl/risers/riser_left_book148mm_h86.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book148mm_h86.stl" download>STL</a></td></tr>
+<tr><td>152 mm</td><td>90 mm</td><td><a href="../downloads/stl/risers/riser_left_book152mm_h90.stl" download>STL</a></td><td><a href="../downloads/stl/risers/riser_right_book152mm_h90.stl" download>STL</a></td></tr>
+</tbody></table></div></details>
+</section>
+<section class="block" id="app">
+<h2>Edge Prep: prepara el diseño</h2>
+<div class="grid2"><div><p>Una pequeña herramienta que funciona por completo en tu navegador. Introduce el tamaño del libro, elige un perfil de impresora, carga tu imagen y obtendrás un PNG por cada canto, una hoja de colocación para la cama de la impresora y una tira de prueba. No se sube nada y no se rastrea nada. Imprime primero la tira de prueba.</p><p><a class="btn" href="../app/index.html?lang=es">Abrir la herramienta Edge Prep</a></p></div>
+<figure><img src="../img/app-es.jpg" width="1200" height="857" alt="Captura de la herramienta Edge Prep" loading="lazy"></figure></div>
+</section>
+<section class="block" id="print">
+<div class="grid2">
+<div><h2>Cómo imprimir las piezas</h2><p>Material PETG, 5 paredes, 40 % de relleno. Imprime las mordazas apoyadas en su lado estrecho, en diagonal sobre una cama de 220 mm (talla M). Imprime los soportes planos. Inserta una tuerca M5 en el alojamiento de cada pomo.</p></div>
+<div><h2>Ferretería que hay que comprar</h2><ul><li>2 × varilla roscada M5 de 130 mm</li><li>6 × tuerca M5</li><li>2 × arandela ancha M5</li><li>Refuerzos opcionales: 2 × varilla roscada M5 de 280 mm, más 4 tuercas</li></ul><p class="muted small">Talla L: las dos mitades de cada mordaza se unen con dos tornillos M5; consulta la guía.</p></div>
+</div>
+</section>
+<section class="block" id="safety">
+<h2>Seguridad</h2>
+<div class="status-box"><p>La tinta UV puede irritar la piel. Usa guantes de nitrilo y sigue la guía de seguridad del fabricante de tu impresora. Usar un utillaje de terceros puede afectar a la garantía: revisa las condiciones del fabricante.</p></div>
+</section>
+<section class="block" id="feedback">
+<h2>Cuéntanos cómo te fue</h2>
+<p>Si la imprimes o la pruebas, queremos saber qué funcionó y qué no. Dos encuestas breves, de unos 4 minutos cada una, anónimas. El correo es opcional.</p>
+<div class="grid2">
+<div class="card"><h3>Tengo una impresora UV</h3><p>Encuesta A: para propietarios y makers que usan una impresora UV de escritorio.</p><p><a class="btn" href="../survey/a-es.html" data-keep-src>Abrir la encuesta</a></p></div>
+<div class="card"><h3>Escribo, publico o encuaderno libros</h3><p>Encuesta B: para autores, editoriales pequeñas y encuadernadores.</p><p><a class="btn" href="../survey/b-es.html" data-keep-src>Abrir la encuesta</a></p></div>
+</div>
+<p style="margin-top:14px">¿Prefieres escribirnos? Envía el modelo de tu impresora, el tamaño del libro, lo que pasó y fotos a <a data-cek-email="contact" href="#">…</a></p>
+<h3 style="margin-top:22px">Novedades</h3>
+<p>Si quieres recibir un correo cuando haya novedades de este proyecto, envíanos un mensaje breve. Al enviarlo aceptas que guardemos tu dirección de correo solo para escribirte sobre este proyecto, y puedes pedirnos que la borremos en cualquier momento.</p>
+<p><a class="btn btn-ghost" data-cek-email="contact" data-keep-text="1" data-subject="Novedades: Colophon Edge Kit" data-body="Por favor, añádanme a la lista de novedades de Colophon Edge Kit. Acepto que guarden mi dirección de correo solo para enviarme novedades de este proyecto." href="#">Escríbenos para recibir novedades</a></p>
+</section>
+<section class="block" id="licence">
+<h2>Licencia</h2>
+<ul><li>Diseños (archivos STL, planos, guía de montaje, imágenes): Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 (CC BY-NC-SA 4.0). Puedes compartirlos y adaptarlos para uso no comercial, citando la autoría y con la misma licencia.</li><li>Edge Prep (la herramienta web): licencia MIT, © 2026 Oleksandr Kiian.</li><li>Textos de este sitio (esta página y las encuestas): todos los derechos reservados.</li></ul>
+<p><a href="../LICENSE-design.txt">Aviso de licencia de los diseños</a> · <a href="../LICENSE-app.txt">Licencia de Edge Prep</a></p>
+</section>
+</div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<p>Colophon Edge Kit es un nombre provisional.</p>
+<p>Es un proyecto independiente. No está afiliado a ningún fabricante de impresoras ni cuenta con su aval. Los nombres de productos son marcas de sus respectivos propietarios.</p>
+<p>Todo se ofrece tal cual, sin garantía de ningún tipo. Úsalo bajo tu propia responsabilidad.</p>
+<p>Contacto: <a data-cek-email="contact" href="#">…</a> · Versión <span data-cek-version></span> · <a href="#top" onclick="window.scrollTo(0,0);return false;">Volver arriba</a></p>
+</div></footer>
+<script src="../config.js"></script>
+<script src="../js/common.js"></script>
+</body>
+</html>
